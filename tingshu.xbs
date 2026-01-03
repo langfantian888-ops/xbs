@@ -1,0 +1,17 @@
+[
+  {
+    "bookSourceName": "听书屋-ting55",
+    "bookSourceGroup": "听书",
+    "bookSourceType": 1,
+    "bookSourceUrl": "https://m.ting55.com",
+    "searchUrl": "https://m.ting55.com/search.php?searchword={{key}}",
+    "searchList": "//div[@class='bookbox']",
+    "searchName": ".//h4/a/text()",
+    "searchAuthor": "",
+    "searchBookUrl": ".//h4/a/@href",
+    "chapterList": "//ul[@class='chapterlist']/li/a",
+    "chapterName": ".//text()",
+    "chapterUrl": ".//@href",
+    "content": "//audio/@src"
+  }
+]
